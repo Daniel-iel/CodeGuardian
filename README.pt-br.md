@@ -72,8 +72,7 @@ O plugin foi removido com sucesso do seu VS Code.
 
 ### 2️⃣ Review de Um Trecho de Código
 
-```
-@CodeReviewer Revise este código verificar boas práticas e segurança:
+*@CodeReviewer* Revise este código verificar boas práticas e segurança:
 
 ```typescript
 function getUserData(userId) {
@@ -81,7 +80,6 @@ function getUserData(userId) {
   const result = db.execute(query);
   return result;
 }
-```
 ```
 
 ### 3️⃣ Review de Pull Request
@@ -113,8 +111,7 @@ Analise:
 
 ### 5️⃣ Review Focado em Segurança
 
-```
-@CodeReviewer Este código tem vulnerabilidades de segurança?
+*@CodeReviewer* Este código tem vulnerabilidades de segurança?
 
 ```javascript
 app.get('/user/:id', (req, res) => {
@@ -123,12 +120,10 @@ app.get('/user/:id', (req, res) => {
   res.json(user);
 });
 ```
-```
 
 ### 6️⃣ Review Focado em Performance
 
-```
-@CodeReviewer Analise este código e identifique problemas de performance:
+*@CodeReviewer* Analise este código e identifique problemas de performance:
 
 ```javascript
 async function getAllUserPosts(userId) {
@@ -141,7 +136,6 @@ async function getAllUserPosts(userId) {
   
   return { user, posts };
 }
-```
 ```
 
 ---

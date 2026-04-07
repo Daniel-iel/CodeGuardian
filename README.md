@@ -72,7 +72,6 @@ The plugin has been successfully removed from your VS Code.
 
 ### 2️⃣ Review a Code Snippet
 
-```
 @CodeReviewer Review this code for best practices and security:
 
 ```typescript
@@ -81,7 +80,6 @@ function getUserData(userId) {
   const result = db.execute(query);
   return result;
 }
-```
 ```
 
 ### 3️⃣ Review a Pull Request
@@ -113,8 +111,7 @@ Analyze:
 
 ### 5️⃣ Security-Focused Review
 
-```
-@CodeReviewer Does this code have security vulnerabilities?
+*@CodeReviewer* Does this code have security vulnerabilities?
 
 ```javascript
 app.get('/user/:id', (req, res) => {
@@ -123,12 +120,10 @@ app.get('/user/:id', (req, res) => {
   res.json(user);
 });
 ```
-```
 
 ### 6️⃣ Performance-Focused Review
 
-```
-@CodeReviewer Analyze this code and identify performance issues:
+*@CodeReviewer* Analyze this code and identify performance issues:
 
 ```javascript
 async function getAllUserPosts(userId) {
@@ -142,7 +137,7 @@ async function getAllUserPosts(userId) {
   return { user, posts };
 }
 ```
-```
+
 
 ---
 
