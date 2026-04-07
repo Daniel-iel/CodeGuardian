@@ -1,0 +1,10 @@
+{
+  "plugins": [
+    {
+      "name": "codereview-agent",
+      "source": ".",
+      "description": "An agent designed to assist with code review tasks, including code analysis, feedback generation, and improvement suggestions.",
+      "version": "1.0.0"
+    }
+  ]
+}

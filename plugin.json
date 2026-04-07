@@ -1,0 +1,15 @@
+{
+  "name": "code-reviewer",
+  "displayName": "Code Reviewer Agent",
+  "description": "Agente de code review para GitHub Copilot. Analisa qualidade de código, boas práticas, segurança (OWASP) e padrões Clean Code / SOLID.",
+  "version": "1.0.0",
+  "publisher": "Daniel-Iel",
+
+  "agents": [
+    { "file": "agents/code-review.agent.md" }
+  ],
+
+  "skills": [
+    { "file": "skills/code-review/SKILL.md" }
+  ]
+}
